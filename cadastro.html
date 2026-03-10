@@ -6,65 +6,70 @@
     <title>Cadastro</title>
 </head>
 <body>
-    <div >
-<div >
-<form action="banco.php" method="post">
+    <h1>Cadastrar usuário</h1>
+    <form action="banco.php" method="post">
 
-<fieldset>
-<legend>1 Dados pessoais</legend>
+        <fieldset>
+            <legend>1 Dados pessoais</legend>
 
-<label>Nome:</label>
-<input type="text" name="nome">
+            <label>Nome:</label>
+            <input type="text" name="nome">
 
-<label>Email:</label>
-<input type="email" name="email">
+            <label>Email:</label>
+            <input type="email" name="email">
 
-<label>Senha:</label>
-<input type="password" name="senha">
+            <label>Senha:</label>
+            <input type="password" name="senha">
 
-<label>Confirma senha:</label>
-<input type="password" name="confirmar">
+            <label>Confirma senha:</label>
+            <input type="password" name="confirmar">
 
-<br><br>
+            <label>Idade:</label>
+            <input type="radio" name="idade" value="acima17">
+            <label>Acima 17</label>
 
-<label>Idade:</label>
+            <input type="radio" name="idade" value="abaixo17">
+            <label>Abaixo ou igual 17</label>
+        </fieldset>
 
-<input type="radio" name="idade" value="acima17">
-<label>Acima 17</label>
+        <fieldset>
+            <legend>2 Perfil</legend>
 
-<input type="radio" name="idade" value="abaixo17">
-<label>Abaixo ou igual 17</label>
+            <label>Descrição:</label>
+            <textarea name="descricao" rows="2" cols="20"></textarea>
 
-<fieldset>
-  <legend>2 Perfil</legend>
+            <label>Perfil trabalho:</label>
+            <select name="perfil_trabalho">
+                <optgroup label="Web">
+                    <option value="frontend">Front-End Developer</option>
+                    <option value="backend">Back-End Developer</option>
+                    <option value="fullstack">Full Stack Developer</option>
+                </optgroup>
+                
+                <optgroup label="Mobile">
+                    <option value="android">Android</option>
+                    <option value="ios">iOS</option>
+                </optgroup>
 
-  <label for="desc">Descrição:</label>
-  <textarea id="desc" name="descricao" rows="2" cols="20"></textarea>
+                <optgroup label="Software">
+                    <option value="desktop">Desktop Developer</option>
+                </optgroup>
+            </select>
 
-  <label for="perfil">Perfil trabalho:</label>
-  <select id="perfil" name="perfil_trabalho">
-    <option value="frontend">Front-End Developer</option>
-    <option value="backend">Back-End Developer</option>
-    <option value="fullstack">Full Stack Developer</option>
-  </select>
+            <label>Interesses:</label>
+            <input type="checkbox" name="interesses[]" value="programador">
+            <label>Programador</label>
+            
+            <input type="checkbox" name="interesses[]" value="design">
+            <label>Design</label>
+            
+            <input type="checkbox" name="interesses[]" value="analista">
+            <label>Analista</label>
+        </fieldset>
 
-  <label>Interesses:</label>
-  <input type="checkbox" id="prog" name="interesses[]" value="programador">
-  <label for="prog">Programador</label>
-  
-  <br> <input type="checkbox" id="des" name="interesses[]" value="design">
-  <label for="des">Design</label>
-  
-  <br>
-  
-  <input type="checkbox" id="ana" name="interesses[]" value="analista">
-  <label for="ana">Analista</label>
-</fieldset>
+        <br>
+        <input type="submit" value="Enviar dados">
 
-<br>
-
-<input type="submit" value="Enviar dados">
-
-</form>
+    </form>
 </body>
 </html>
